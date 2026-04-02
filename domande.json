@@ -1,114 +1,5 @@
 [
     {
-        "id": 1001,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "One of the following statements concerning the mechanism of ac on of an bacterial drugs is  FALSE:",
-        "opzioni": [
-            "[A] Quinolones, such as ciprofloxacin, act by inhibi ng the DNA gyrase of bacteria",
-            "[B] B-lactams inhibit the transpep dase reacr on and prevent cell wall synthesis",
-            "[C] Aminoglycosides inhibit folic acid synthesis",
-            "[D] Cotrimoxazole (Bactrim) acts by inhibi ng the folic acid synthesis"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1002,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "One of the following sentences concerning the diagnosis of arboviral infec ons (such as  Dengue virus, Chikungunya virus) is FALSE:",
-        "opzioni": [
-            "[A] The detec on of NS1 an gen in plasma is useful for direct diagnosis of Dengue virus  infec on",
-            "[B] Diagnosis is performed by molecular methods to detect the viral RNA and serological  tests to detect IgM and IgG",
-            "[C] An-Dengue virus IgG can cross react with an body of other flaviviruses",
-            "[D] Serology is useful in the first days (0-7) a er symptoms onset, while a er day 7 only  PCR in plasma samples can be used"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1003,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Which of the following statements related to pre-analy cal variability is FALSE?",
-        "opzioni": [
-            "[A] It is linked to the analy cal method itself",
-            "[B] It can be linked to a non correct informa on of the pa ent about sampling condi ons",
-            "[C] It is due to real changes in analyte levels",
-            "[D] It can be introduced from the me of collec on to the me of measurements"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1004,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "When talking about measurement errors, a …….. error can be caused by con ngent factors, like  a human error. Choose the right answer to fill the gap",
-        "opzioni": [
-            "[A] Casual",
-            "[B] Systema c",
-            "[C] Standard",
-            "[D] Systemic -----------------------------------------------------------------------------------------------------------------------------------"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1005,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Quale delle seguen condizioni NON cos tuisce un fa ore di rischio per l'insorgenza di  aterosclerosi?",
-        "opzioni": [
-            "[A] Anemia",
-            "[B] iperomocisteinemia",
-            "[C] diabete",
-            "[D] ipercolesterolemia  a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1006,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Dovendo ordinare le lipoproteine in base alla densità crescente, quali delle seguen è corre a?",
-        "opzioni": [
-            "[A] LDL, HDL, chilomicroni, VLDL, IDL",
-            "[B] HDL, l LDL, IDL, VLDL, chilomicroni",
-            "[C] chilomicroni, VLDL, IDL, LDL, HDL   c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1007,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Quale dei seguen parametri di laboratorio risulta par colarmente u le per il controllo  farmacologico del diabete?",
-        "opzioni": [
-            "[A] Emoglobina glicata (HbA1",
-            "[C] ",
-            "[B] Emoglobina totale",
-            "[C] proteina c rea va  a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1008,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Quale di ques enzimi è indicatori di un danno epatocellulare?",
-        "opzioni": [
-            "[A] Glucosio-6-fosfato deidrogenasi (G6PD)",
-            "[B] la co deidrogenasi (LDH)",
-            "[C] fosfatasi alcalina (ALP)",
-            "[D] transaminasi (SGOT e SGPT) o aminotransferasi (AST e ALT)  d"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1009,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Le urine di un paziente con proteinuria glomerulare sono cara erizzate dalla:",
-        "opzioni": [
-            "[A] assenza di proteine",
-            "[B] presenza di corpi chetonici",
-            "[C] presenza di proteine ad alto peso molecolare (PM> 70.000 D",
-            "[A] ",
-            "[D] presenze di proteine a basso peso molecolare (PM tra 10.000 e 30.000 D",
-            "[A] c"
-        ],
-        "corretta": ""
-    },
-    {
         "id": 1010,
         "categoria": "Medicina/Laboratorio",
         "testo": "Quali dei seguen parametri è un indice di funzionalità renale?",
@@ -133,138 +24,6 @@
         "corretta": "B"
     },
     {
-        "id": 1012,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "L'eritropoie na è prodo a prevalentemente:",
-        "opzioni": [
-            "[A] dal rene",
-            "[B] dalla milza e dai linfonodi",
-            "[C] dal midollo osseo",
-            "[D] dal fegato  a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1013,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "La ferri na:",
-        "opzioni": [
-            "[A] Lega il ferro nei deposi",
-            "[B] elimina il ferro con la bile",
-            "[C] consente l'assorbimento intes nale del ferro",
-            "[D] trasporta il ferro nel sangue periferico  a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1014,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "La transferrina:",
-        "opzioni": [
-            "[A] Elimina il ferro con la bile",
-            "[B] Trasporta il ferro nel sangue periferico",
-            "[C] Lega il ferro nei deposi",
-            "[D] consente l'assorbimento intes nale del ferro  b"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1015,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "La mutazione del fa ore V di Leiden determina una condizione di:",
-        "opzioni": [
-            "[A] Anemia",
-            "[B] Trombofilia",
-            "[C] susce bilità alle infezioni",
-            "[D] emorragia  b"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1016,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "An trombina III, proteina C e proteina S sono:",
-        "opzioni": [
-            "[A] Inibitori dell'a vazione piastrinica",
-            "[B] a vatore della via estrinseca della cascata coagula va",
-            "[C] a vatori della via intrinseca della cascata coagula va",
-            "[D] inibitori naturali della cascata coagula va  d"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1017,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "La Alfa1-an tripsina è:",
-        "opzioni": [
-            "[A] un inibitore del fa ore c tre del complemento",
-            "[B] un inibitore della cascata coagula va",
-            "[C] un inibitore dell'a vazione piastrinica",
-            "[D] una an proteasi   d"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1018,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "L'espressione dei rece ori per le LDL presen sulla membrana degli epatoci dipende da:",
-        "opzioni": [
-            "[A] concentrazione di HDL nel sangue periferico",
-            "[B] concentrazione di LDL nel sangue periferico",
-            "[C] concentrazioni di bilirubina all'interno degli epatoci",
-            "[D] concentrazione di colesterolo all'interno degli epatoci  d"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1019,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "La diagnosi di intolleranza al glucosio si pone quando:",
-        "opzioni": [
-            "[A] la glicemia due ore da carico di glucosio è superiore uguale a mg/dl",
-            "[B] la glicemia a digiuno è superiore o uguale a 126 mg/dl",
-            "[C] la glicemia digiuno e tra 80 e 100 mg/dl",
-            "[D] la glicemia e due ore da carico di glucosio e 140 e 200 mg/dl  d"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1020,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "In un paziente con grave deficit funzionale epa co i tempi di coagulazione risultano:",
-        "opzioni": [
-            "[A] entrambi allunga",
-            "[B] entrambi normali",
-            "[C] entrambi rido",
-            "[D] aPTT allungato e PT normale  a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1021,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "L’urobilinogeno è:",
-        "opzioni": [
-            "[A] il prodo o della coagulazione epa ca della bilirubina con acido glucuronico",
-            "[B] un composto formato nell'intes no dalla degradazione della bilirubina",
-            "[C] un ceppo ba erico presente nelle urine",
-            "[D] un po di cristallo riscontrabile all'esame del sedimento urinario  b"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1022,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Un individuo di gruppo sanguigno 0 può ricevere sangue di po:",
-        "opzioni": [
-            "[A] Tu i gruppi (A, B, AB, 0)",
-            "[B] solo B o AB",
-            "[C] solo A o AB",
-            "[D] solo 0   d"
-        ],
-        "corretta": ""
-    },
-    {
         "id": 1023,
         "categoria": "Medicina/Laboratorio",
         "testo": "Nelle anemie sideropeniche (cioè da carenza di ferro)  il volume corpuscolare medio (MCV)   risulta essere:",
@@ -275,114 +34,6 @@
             "[D] Rido o"
         ],
         "corretta": "D"
-    },
-    {
-        "id": 1024,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Nel mondo occidentale, la principale causa di anemia sideropenica (cioè da carenza di ferro) è  cos tuita da:",
-        "opzioni": [
-            "[A] Carenze alimentari",
-            "[B] mala e intes nali responsabili di sindromi da malassorbimento",
-            "[C] emorragie croniche",
-            "[D] rido a a vità fisica  c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1025,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Il tempo di tromboplas na parziale a vata (aPTT) valuta:",
-        "opzioni": [
-            "[A] La via intrinseca e la via comune della cascata coagula va",
-            "[B] la sola via comune della cascata coagula va",
-            "[C] la via intrinseca, la via estrinseca e la via comune della cascata coagula va",
-            "[D] la via estrinseca è la via comune della cascata coagula va  a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1026,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Il tempo di protrombina (o tempo di Quick) valuta:",
-        "opzioni": [
-            "[A] La sola via comune della cascata coagula va",
-            "[B] la via intrinseca, la via estrinseca e la via comune della cascata coagula va",
-            "[C] la via intrinseca e la via comune della cascata coagula va",
-            "[D] la via estrinseca è la via comune della cascata coagula va  d"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1027,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Quale delle seguen sostanze induce la produzione epa ca delle proteine della fase acuta?",
-        "opzioni": [
-            "[A] Interleuchina 6 (IL-6)",
-            "[B] proteina C rea va",
-            "[C] eritropoie na",
-            "[D] fibrinogeno  a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1028,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Nel tracciato ele rofore co le HDL migrano tra le:",
-        "opzioni": [
-            "[A] Beta globuline",
-            "[B] albumine",
-            "[C] Alfa globuline",
-            "[D] gamma globuline  c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1029,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "L'emogasanalisi si esegue un prelievo di sangue:",
-        "opzioni": [
-            "[A] Venoso",
-            "[B] capillare",
-            "[C] arterioso",
-            "[D] midollare   c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1030,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Il riscontro di feci di colore chiaro (acoliche o ipocoliche) è cara eris co in pazien con:",
-        "opzioni": [
-            "[A] Ostruzione delle vie biliari",
-            "[B] diabete mellito",
-            "[C] trombofilia",
-            "[D] anemia sideropenica   a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1031,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Il riscontro di nitri nelle urine è indice di:",
-        "opzioni": [
-            "[A] Insufficienza epa ca",
-            "[B] diabete",
-            "[C] elevata carica ba erica nelle vie urinarie",
-            "[D] grave emolisi intravascolare  c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1032,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Cosa sono i cilindri?",
-        "opzioni": [
-            "[A] Coaguli di sangue che si formano nei tubuli renali",
-            "[B] calcoli presen negli ureteri",
-            "[C] funghi di forma cilindrica che si osservano nel sedimento urinario",
-            "[D] formazioni di matrice proteica che riproducono a stampo il lume dei tubuli distali e  dei do colle ori   d"
-        ],
-        "corretta": ""
     },
     {
         "id": 1033,
@@ -397,172 +48,434 @@
         "corretta": "B"
     },
     {
-        "id": 1034,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Quale tra queste popolazioni cellulari leucocitaria è, di norma, la più rappresentata nel sangue  periferico di un sogge o adulto?",
-        "opzioni": [
-            "[A] Granuloci polimorfonuclea eosinofili",
-            "[B] granuloci polimorfonuclea neutrofili",
-            "[C] monoci",
-            "[D] linfoci   b"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1035,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Il siero si differenzia dal plasma per la mancanza di:",
-        "opzioni": [
-            "[A] Albumina",
-            "[B] immunoglobuline",
-            "[C] f ibrinogeno",
-            "[D] ele roli   c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1036,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Quale di ques quadri di laboratorio cara erizza le anemie da mala a cronica?",
-        "opzioni": [
-            "[A] Aumento della sideremia e riduzione della ferri nemia",
-            "[B] aumento della sideremia aumento della ferri nemia",
-            "[C] riduzione della sideremia aumento della ferri nemia",
-            "[D] riduzione della sideremia e riduzione della ferri nemia  c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1037,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Nelle anemie emoli che (da precoce distruzione dei globuli rossi) il numero dei re coloci è:",
-        "opzioni": [
-            "[A] Aumentato  normale",
-            "[B] variabili in funzione del MCV (volume corpuscolare medio)",
-            "[C] ",
-            "[D] rido o   a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1038,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "I farmaci dicumarol IC (inibitori della vitamina K: warfarin - coumadin) hanno un'azione:",
-        "opzioni": [
-            "[A] An coagulante",
-            "[B] fibrinoli ca",
-            "[C] ba ericida",
-            "[D] A  An aggregante"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1039,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "L'i ero che si riscontra in pazien con anemia emoli ca (da precoce distruzione dei globuli  rossi) è cara erizzato da:",
-        "opzioni": [
-            "[A] Assenza di bilirubina nel sangue periferico",
-            "[B] iperbilirubinemia dire a",
-            "[C] iperbilirubinemia indire a",
-            "[D] iperbilirubinemia mista (dire a e indire",
-            "[A] c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1040,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "La sindrome di Gilbert è conseguente a:",
-        "opzioni": [
-            "[A] Emolisi intravascolare",
-            "[B] rido a a vità della glucoronil transferasi",
-            "[C] rido a a vità delle transaminasi (o aminotrnsferasi)",
-            "[D] immaturità della barriera ematoencefalica   b"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1041,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Il riscontro di corpi chetonici nelle urine (chetonuri",
-        "opzioni": [
-            "[A] indica la presenza di:",
-            "[A] Emolisi intravascolare",
-            "[B] insufficienza renale",
-            "[C] insufficienza epa ca",
-            "[D] d  diabete di po 1 scompensato digiuno prolungato"
-        ],
-        "corretta": ""
-    },
-    {
         "id": 1042,
         "categoria": "Medicina/Laboratorio",
-        "testo": "quale dei seguen parametri di laboratorio risulta par colarmente u le per il controllo  farmacologico del diabete?  • INR  • Emoglobina glicata (HbA1",
+        "testo": "Nelle Anemia Megaloblas che da carenza di vitamina B12 il volume corpuscolare medio (MCV)  risulta essere:",
         "opzioni": [
-            "[C] • Proteina C rea va  • Emoglobina totale"
-        ],
-        "corretta": "B"
-    },
-    {
-        "id": 1043,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "In quale forma la bilirubina può passare il filtro glomerulare, ed essere quindi riscontrata nelle  urine?  • Nella sola forma non coniugata (indire",
-        "opzioni": [
-            "[A] • In nessuna delle due forme, dire a e indire a  • In entrambe le forme, dire a e indire a  • Nella sola forma coniugata (dire",
-            "[A] "
+            "[A] Normale",
+            "[B] Variabile in funzione del numero di globuli rossi (RGB)",
+            "[C] Rido o",
+            "[D] Aumentato"
         ],
         "corretta": "D"
     },
     {
         "id": 1044,
         "categoria": "Medicina/Laboratorio",
-        "testo": "Quale delle seguen affermazioni rela ve alla specificità diagnos ca e corre a?",
+        "testo": "In un campione di sangue periferico la componente corpuscolata cos tuisce:",
         "opzioni": [
-            "[A] Si calcola come il rapporto tra i veri posi vi e i mala",
-            "[B] si calcola come il rapporto tra i veri nega vi e i sani",
-            "[C] si calcola come il rapporto tra i veri nega vi e i mala",
-            "[D] si calcola come il rapporto tra i veri posi vi e i sani  b"
+            "[A] Circa il 65% del volume ema co totale",
+            "[B] Circa l’80% del volume ema co totale",
+            "[C] Circa il 45% del volume ema co totale",
+            "[D] Circa il 25% del volume ema co totale"
         ],
-        "corretta": ""
+        "corretta": "C"
     },
     {
         "id": 1045,
         "categoria": "Medicina/Laboratorio",
-        "testo": "Quale delle seguen definizioni descrive l'errore sistema co?",
+        "testo": "La Bilirubina è il prodo o del catabolismo:",
         "opzioni": [
-            "[A] Componente della deviazione che, nelle misurazioni ripetute, rimane costante e varia  in modo prevedibile",
-            "[B] nessuna delle altre risposte corre a",
-            "[C] componente della deviazione che, nelle misurazioni ripetute, varia in modo  imprevedibile",
-            "[D] errore di metodo o procedura sistema camente rilevato ai controlli sull'a vità del  personale di laboratorio  a"
+            "[A] Dell’eme",
+            "[B] Delle basi puriniche",
+            "[C] Della globina",
+            "[D] Della crea na"
         ],
-        "corretta": ""
+        "corretta": "A"
     },
     {
         "id": 1046,
         "categoria": "Medicina/Laboratorio",
-        "testo": "A quale/i scopo/i è u le effe uare una biopsia liquida in ambito oncologico?",
+        "testo": "La Crea nina deriva dal catabolismo:",
         "opzioni": [
-            "[A] Tu e le altre risposte sono corre e",
-            "[B] per la valutazione della eterogeneità tumorale",
-            "[C] per la stra ficazione dei pazien , nell'o ca di migliorare le scelte terapeu che e di  definire la prognosi",
-            "[D] per il monitoraggio in tempo reale della mala a  a"
+            "[A] Della crea nina e della fosfocrea na",
+            "[B] Delle basi puriniche",
+            "[C] Degli amminoacidi",
+            "[D] Dell’eme"
         ],
-        "corretta": ""
+        "corretta": "A"
     },
     {
         "id": 1047,
         "categoria": "Medicina/Laboratorio",
-        "testo": "Nella pra ca clinica in Italia la biopsia liquida è approvata nel contesto del carcinoma del  polmone non a piccole cellule (non-small cell lung carcinoma-NSCLC)",
+        "testo": "L’urea deriva dal catabolismo:",
         "opzioni": [
-            "[A] Per monitorare la comparsa e/o presenza di mutazioni a carico del gene EGFR, in una  prospe va di terapia mirata",
-            "[B] solo nei pazien per i quali non sia possibile effe uare una biopsia classica",
-            "[C] tu e le altre risposte sono errate",
-            "[D] solo nei pazien con NSCLC avanzato pre-tra a con inibitori delle Tyr-chinasi  a"
+            "[A] Della globina",
+            "[B] Dell’eme",
+            "[C] Delle basi puriniche",
+            "[D] Degli amminoacidi"
         ],
-        "corretta": ""
+        "corretta": "D"
     },
     {
         "id": 1048,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "L’anemia perniciosa è:",
+        "opzioni": [
+            "[A] Un anemia emoli ca che tende ad aggravarsi nel tempo",
+            "[B] Una anemia sideropenica di grado severo",
+            "[C] Una anemia conseguente ad una grave emorraggia",
+            "[D] Una forma di anemia megaloblas ca del deficit del fa ore intrinseco per l’assorbimento  della vitamina B12"
+        ],
+        "corretta": "D"
+    },
+    {
+        "id": 1049,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "il test di COOMS DIRETTO viene impiegato per ricercare:",
+        "opzioni": [
+            "[A] Immunocomplessi circolan",
+            "[B] An corpi adesi alla membrana degli eritroci",
+            "[C] An corpi adesi alle cellule endoteliale",
+            "[D] An corpi an-eritroci liberi nel siero"
+        ],
+        "corretta": "B"
+    },
+    {
+        "id": 1050,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "La via intrinseca della cascata coagula va è a vata dalla:",
+        "opzioni": [
+            "[A] Emoglobina",
+            "[B] Albumina",
+            "[C] Tromboplas na o Fa ore Tissutale",
+            "[D] Bilirubina"
+        ],
+        "corretta": "C"
+    },
+    {
+        "id": 1051,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Quale di queste condizioni è associata ad uno stato di Trombofilia?",
+        "opzioni": [
+            "[A] Carenza di vitamina B12",
+            "[B] Carenza di vitamina K",
+            "[C] Mala a di Von Wilebrand",
+            "[D] Iperomocistenemia"
+        ],
+        "corretta": "D"
+    },
+    {
+        "id": 1052,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "La bilirubina è prodo a:",
+        "opzioni": [
+            "[A] Dagli epatoci",
+            "[B] Dai fagoci mononuclea del sistema re cole endoteliale",
+            "[C] Dalle cellule endoteliali",
+            "[D] Dai linfoci B"
+        ],
+        "corretta": "B"
+    },
+    {
+        "id": 1053,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Il termine “ematuria” indica:",
+        "opzioni": [
+            "[A] Presenza di globuli rossi nel sedimento urinario",
+            "[B] Presenza di bilirubina nelle urine",
+            "[C] Presenza di emoglobina nelle urine",
+            "[D] Presenza di leucoci nel sedimento urinario"
+        ],
+        "corretta": "A"
+    },
+    {
+        "id": 1054,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "La clearance di quale sostanza viene valutata per determinare la capacità di filtrazione  glomerulare?",
+        "opzioni": [
+            "[A] Crea nina",
+            "[B] Albumina",
+            "[C] Glucosio",
+            "[D] Emoglobina"
+        ],
+        "corretta": "A"
+    },
+    {
+        "id": 1055,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Un individuo di gruppo sanguigno B può ricevere sangue di po:",
+        "opzioni": [
+            "[A] Solo AB",
+            "[B] B o 0",
+            "[C] Tu i gruppi (A,B,AB e 0)",
+            "[D] Solo A"
+        ],
+        "corretta": "B"
+    },
+    {
+        "id": 1056,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Il tempo di tromboplas ne parziale a vata (aPPT) valuta:",
+        "opzioni": [
+            "[A] La via estrinseca e la via comune della cascata coagula va",
+            "[B] La via intrinseca e la estrinseca e la via comune della cascata coagula va",
+            "[C] La via intrinseca e la via comune della cascata coagulazione",
+            "[D] La sola via comune della cascata coagula va"
+        ],
+        "corretta": "C"
+    },
+    {
+        "id": 1057,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "quale dei seguen parametri di laboratorio risulta par colarmente u le per il controllo  farmacologico del diabete?",
+        "opzioni": [
+            "[A] • Proteina C rea va  • Emoglobina totale"
+        ],
+        "corretta": "B"
+    },
+    {
+        "id": 1058,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "La bilirubina “indire a” corrisponde alla bilirubina:",
+        "opzioni": [
+            "[A] Coniugata con acido glicuronico",
+            "[B] Contenuta nei globuli rossi",
+            "[C] Contenuta negli eritroblas midollari",
+            "[D] Non coniugata con acido glicuronico"
+        ],
+        "corretta": "D"
+    },
+    {
+        "id": 1059,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Il termine “piuria” indica:",
+        "opzioni": [
+            "[A] Presenza di bilirubina nelle urine",
+            "[B] Presenza di globuli rossi nel sedimento urinario",
+            "[C] Presenza di leucoci nel sedimento urinario",
+            "[D] Presenza di emoglobine nelle urine"
+        ],
+        "corretta": "C"
+    },
+    {
+        "id": 1060,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "L’aumento del numero dei re coloci è indica vo di una anemia:",
+        "opzioni": [
+            "[A] Emoli ca",
+            "[B] Megaloblas ca",
+            "[C] Da mala a cronica",
+            "[D] Sideropenica"
+        ],
+        "corretta": "A"
+    },
+    {
+        "id": 1061,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Quale delle seguen vitamine è indispensabile per un corre o funzionamento del sistema  emosta co?",
+        "opzioni": [
+            "[A] K",
+            "[B] B12",
+            "[C] D",
+            "[D] C"
+        ],
+        "corretta": "A"
+    },
+    {
+        "id": 1062,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Cose’è l’ aPTT ra o?",
+        "opzioni": [
+            "[A] Il valore di aPTT espresso in scala logaritmica",
+            "[B] Il rapporto tra il valore di aPTT ed il tempo di sanguinamento",
+            "[C] Il rapporto tra il valore di PT ed il valore di aPTT",
+            "[D] Il rapporto tra il valore di aPTT del plasma del sogge o in esame e quello di un campione di  controllo"
+        ],
+        "corretta": "D"
+    },
+    {
+        "id": 1063,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Quando si osserva l’aumento della proteina C rea va a seguiro di un danno tessutale?",
+        "opzioni": [
+            "[A] Dopo 72 ore",
+            "[B] Dopo 8 ore",
+            "[C] Dopo 24 ore",
+            "[D] Dopo 48 ore"
+        ],
+        "corretta": "B"
+    },
+    {
+        "id": 1064,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Quale dei seguen ruoli è svolto dai chilimicroni?",
+        "opzioni": [
+            "[A] Fornire trigliceridi alimentari dire amente ai tessu muscolare e adiposo e trasportare il  colesterolo alimentare al fegato",
+            "[B] Prelevare il colesterolo dai tessu periferici e veicolarlo al fegato",
+            "[C] Regolare l’espressione dei rece ori per le LDL presen sulla membrana degli epatoci",
+            "[D] Veicolare il colesterolo ai tessu periferici"
+        ],
+        "corretta": "A"
+    },
+    {
+        "id": 1065,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Quale delle seguen lipoproteine con ene la maggiore percentuale di colesterolo?",
+        "opzioni": [
+            "[A] VLDL",
+            "[B] LDL",
+            "[C] HDL",
+            "[D] Chilomicroni"
+        ],
+        "corretta": "B"
+    },
+    {
+        "id": 1066,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Indicando con P la concentrazione plasma della sostanza u lizzata per eseguire l’indagine, U la  concentrazione urinaria della stessa sostanza e V la quan tà di urina nell’unità di tempo la  formula della clearance è:",
+        "opzioni": [
+            "[A] Clearance = U x V / P",
+            "[B] Clearance = P/ U x V",
+            "[C] Clearance = U / V x P",
+            "[D] Clearance = U / V + P"
+        ],
+        "corretta": "A"
+    },
+    {
+        "id": 1067,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "L’eparina ha una azione:",
+        "opzioni": [
+            "[A] Ba ericida",
+            "[B] An coagulante",
+            "[C] An aggregante",
+            "[D] Fibrinoli ca"
+        ],
+        "corretta": "B"
+    },
+    {
+        "id": 1068,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Nel tracciato ele rofore co le LDL migrano tra le:",
+        "opzioni": [
+            "[A] Gamma-globuline",
+            "[B] Albumine",
+            "[C] Beta-globuline",
+            "[D] Alfa-globuline"
+        ],
+        "corretta": "C"
+    },
+    {
+        "id": 1069,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Cosa è il diabete gestazionale?",
+        "opzioni": [
+            "[A] Una forma di diabete che insorge a seguito di una gravidanza in donne che hanno fa o uso  di an concezionali orali",
+            "[B] Una forma di diabete che insorge a seguito di una gravidanza non portata a termine",
+            "[C] Una forma di diabete che insorge durante la gravidanza",
+            "[D] Una forma di diabete che insorge a seguito di una gravidanza con parto prematuro"
+        ],
+        "corretta": "C"
+    },
+    {
+        "id": 1070,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Quale di ques enzimi è indicatore di un danno colesta co (da stasi di bile nelle vie biliari)?",
+        "opzioni": [
+            "[A] Fosfatasi alcalina (ALP)",
+            "[B] Transaminasi (SGOT e SGTP) o aminotransferasi (AST e ALT)",
+            "[C] La ca deidrogenasi (LDH)",
+            "[D] Glucosio-6-fosfato deidrogenasi (G6PD)"
+        ],
+        "corretta": "A"
+    },
+    {
+        "id": 1071,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Se un genitore ha gruppo sanguigno 0 e l’altro è di gruppo AB i loro figli saranno:",
+        "opzioni": [
+            "[A] Indifferentamente di gruppo A,B 0 o AB",
+            "[B] Tu di gruppo 0",
+            "[C] Tu di gruppo AB",
+            "[D] Sta s camente il 50% di gruppo A e il 50% di gruppo B"
+        ],
+        "corretta": "D"
+    },
+    {
+        "id": 1072,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Nelle talassemie il volume corpuscolare medio (MCV) risulta essere:",
+        "opzioni": [
+            "[A] Variabile in funzione del numero di globuli rossi (RGB)",
+            "[B] Normale",
+            "[C] Rido o",
+            "[D] Aumentato"
+        ],
+        "corretta": "C"
+    },
+    {
+        "id": 1073,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "In un paziente con grave deficit funzionale epa co il rapporto albumina/globuline risulta  essere:",
+        "opzioni": [
+            "[A] Invariato rispe o ai valori di riferimento",
+            "[B] Rido o",
+            "[C] Aumentato",
+            "[D] Variabile in funzione della residua funzionalità renale"
+        ],
+        "corretta": "B"
+    },
+    {
+        "id": 1074,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "In quale forma la bilirubina può passare il filtro glomerulare, ed essere quindi riscontrata nelle  urine?",
+        "opzioni": [
+            "[A] • In nessuna delle due forme, dire a e indire a  • In entrambe le forme, dire a e indire a  • Nella sola forma coniugata (dire",
+            "[B] "
+        ],
+        "corretta": "D"
+    },
+    {
+        "id": 1075,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Il riscontro di cristalli nel sedimento urinario:",
+        "opzioni": [
+            "[A] Indica un emorragia delle vie urinarie",
+            "[B] Indica una infezione delle vie urinarie",
+            "[C] Indica una ostruzione delle vie urinarie",
+            "[D] Non ha un preciso significato patologico"
+        ],
+        "corretta": "D"
+    },
+    {
+        "id": 1076,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Quale è il fa ore della coagulazione con minore emivita?",
+        "opzioni": [
+            "[A] X",
+            "[B] VII",
+            "[C] I",
+            "[D] II"
+        ],
+        "corretta": "B"
+    },
+    {
+        "id": 1077,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Nel paziente diabe co la poliuria è causata dalla:",
+        "opzioni": [
+            "[A] Alterazione del centro della sete localizzato a livello ipotalamico",
+            "[B] Rido a capacità del tubulo renale di riassorbire l’acqua",
+            "[C] Rido a funzionalità renale consegue alla nefropa a diabe ca",
+            "[D] Diuresi osmo ca provocata dalla glicosuria"
+        ],
+        "corretta": "D"
+    },
+    {
+        "id": 1078,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Nei pazien con emofilia A (deficit di fa ore VIII) i tempi di coagulazione di PT e aPTT  risulteranno:",
+        "opzioni": [
+            "[A] Entrambi allunga",
+            "[B] PT normale e aPTT allungato",
+            "[C] PT allungato e aPTT normale",
+            "[D] Entrambi normali"
+        ],
+        "corretta": "B"
+    },
+    {
+        "id": 1084,
         "categoria": "Medicina/Laboratorio",
         "testo": "Quale dei seguen approcci si rivela maggiormente adeguato nello screening neonatale  dell'ipo roidismo congenito?",
         "opzioni": [
@@ -574,93 +487,7 @@
         "corretta": "C"
     },
     {
-        "id": 1049,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Nel test di screening neonatale per la fenilchetonuria:",
-        "opzioni": [
-            "[A] le concentrazioni di fenilalanina e rosina sono determinate in un campione di sangue  depositato sulla car na di Guthrie",
-            "[B] Le concentrazioni di acido fenilpiruvico e rosina sono determinate in un campione di  sangue depositato sulla car na di Guthrie",
-            "[C] la concentrazione di fenilalanina è determinata in un campione depositato sulla  car na di Guthrie",
-            "[D] la concentrazione di acido fenilpiruvico è determinata in un campione di sangue  depositato sulla car na di Guthrie  c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1050,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Quale delle seguen affermazioni sulla droplet digital PCR (ddPCR) è falsa?",
-        "opzioni": [
-            "[A] Nella ddPCR non è possibile effe uare mul plexing",
-            "[B] la ddPCR funziona grazie alla presenza di interpellan o sonde fluorescen",
-            "[C] la ddPCR non è influenzata da variazioni di efficienza nella reazione di amplificazione",
-            "[D] le prove di ddPCR non necessitano di replica tecnici  a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1051,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "La ricerca di mutazioni in pannelli di geni (selezionare la risposta corre",
-        "opzioni": [
-            "[A] :",
-            "[A] è applicata nel campo delle mala e eredo-cos tuzionali e in campo oncologico",
-            "[B] è applicato in campo oncologico ma non nel campo delle mala e eredo-cos tuzionali",
-            "[C] è applicata nel campo delle mala e eredo cos tuzionali ma non in campo oncologico",
-            "[D] non trova applicazione in ambito clinico, ma solo a scopo di ricerca  a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1052,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Che cosa è uno studio clinico ad ombrello (umbrella trial):",
-        "opzioni": [
-            "[A] uno studio in cui ai pazien , affe da una stessa mala a, viene offerto lo stesso  tra amento sulla base di cara eris che gene che condivise",
-            "[B] uno studio in cui hai pazien , affe da una stessa mala a, vengono offer  tra amen diversi a seconda delle loro cara eris che gene che",
-            "[C] uno studio in quei pazien , affe da diverse mala e, viene offerto lo stesso  tra amento sulla base di cara eris che gene che condivise",
-            "[D] uno studio in cui ai pazien , affe da diverse mala e, vengono offer tra amen  diversi a seconda delle loro cara eris che gene che  b"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1053,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "L'accuratezza delle analisi di linkage dipende da:",
-        "opzioni": [
-            "[A] tu e le altre risposte sono corre e",
-            "[B] la disponibilità di materiale gene co da più membri della famiglia (ad esempio fratelli,  genitori, nonni, prole)",
-            "[C] quanto è vicino al marcatore gene co scelto al gene correlato alla mala a",
-            "[D] il po di trasmissione della mala a (dominante o recessiv",
-            "[A] a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1054,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Quale delle seguen affermazioni sui test gene ci massarray è corre a?",
-        "opzioni": [
-            "[A] E una tecnica basata sull'uso di sonde marcate",
-            "[B] e una tecnica basata sull'uso di nucleo di fluorescen",
-            "[C] è tecnica basata assoluto di nucleo di terminatori",
-            "[D] è una tecnica basata sull'uso di nucleo di marca radioa vamente  c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1055,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Dei test gene ci basa su mass-array:",
-        "opzioni": [
-            "[A] Le mutazioni vengono rilevate in base alla diversa massa",
-            "[B] le mutazioni vengono rileva in base alla diversa carica",
-            "[C] le mutazioni vengono rileva in base alla diversa temperatura di denaturazione",
-            "[D] le mutazioni vengono rilevate in base al diverso rapporto carica/massa  d"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1056,
+        "id": 1092,
         "categoria": "Medicina/Laboratorio",
         "testo": "La figura rappresenta un approccio ARMS PCR tetra-primer per il rilevamento di una mutazione  A/G nell’esone 3 del gene rappresentato nel pannello A. Sulla base delle posizioni dei qua ro  primer e dei prodo PCR a esi, e considerando che ciascun pun no rappresenta una singola  base, definire quali sono i geno pi dei campioni in ciascuna corsia (lane).",
         "opzioni": [
@@ -672,189 +499,7 @@
         "corretta": "D"
     },
     {
-        "id": 1057,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Sulla base delle curve HRM nella figura, cosa si può dire dei tre campioni analizza ?",
-        "opzioni": [
-            "[A] Il campione “blu” è eterozigote",
-            "[B] il campione “verde” è eterozigote",
-            "[C] il campione “rosso” è eterozigote",
-            "[D] non è possibile esprimersi sulla zigosità dei campioni  a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1058,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Quale delle seguen affermazioni rela ve alla sensibilità diagnos ca è corre a?",
-        "opzioni": [
-            "[A] Si calcola come il rapporto tra i veri nega vi e i mala",
-            "[B] si calcola come il rapporto tra i veri posi vi e i sani",
-            "[C] si calcola come il rapporto tra i veri posi vi e i mala",
-            "[D] si calcola come rapporto tra i veri nega vi e i sani  c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1059,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Quale delle seguen affermazioni sulla specificità anali ca di un metodo è vera?",
-        "opzioni": [
-            "[A] Si definisce come la capacità del metodo di determinare solo ed interamente l'analita  da analizzare, senza interferenze da parte di altre sostanze presen nel campione",
-            "[B] viene definita come la capacità di un metodo di rilevare piccole variazioni nella  concentrazione di un analita",
-            "[C] dipende dal limite di quan ficazione del metodo",
-            "[D] è la concordanza tra diverse misurazioni indipenden effe uate sullo stesso campione  a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1060,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "In una biopsia liquida le cellule tumorali circolan possono essere separate dalle altre cellule  sulla base di:",
-        "opzioni": [
-            "[A] esclusivamente proprietà fisiche (per esempio carica e/o mass",
-            "[A] ",
-            "[B] Nulla di quanto riportato nelle altre risposte",
-            "[C] proprietà fisiche e/o biologiche",
-            "[D] esclusivamente proprietà biologiche (per esempio espressione di marcatori di  superficie)  c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1061,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "In un neonato so oposto a screening neonatale, si riscontra un livello di 17  idrossiprogesterone pari a 11323 ng/dl. che cosa si può sospe are in base a questo risultato?",
-        "opzioni": [
-            "[A] che il neonato sia affe o da fibrosi cis ca",
-            "[B] che il neonato sia affe o da iperplasia surrenale congenita",
-            "[C] che il neonato sia sano",
-            "[D] che il neonato sia affe o da gala osemia  b"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1062,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Quale delle seguen affermazioni sulla droplet digital PCR (ddPCR) è VERA?",
-        "opzioni": [
-            "[A] Consente solo la quan ficazione rela va del target",
-            "[B] è una PCR endpoint",
-            "[C] consente alla quan ficazione assoluta del target solo se si u lizzano sonde specifiche",
-            "[D] è altamente specifica, ma poco sensibile  b"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1063,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Nella droplet digital PCR (ddPCR) (selezionare la risposta corre",
-        "opzioni": [
-            "[A] :",
-            "[A] si assembla la reazione di PCR, si effe ua l'amplificazione, si suddivide l’amplificato  nelle diverse droplet ed infine si effe ua la le ura",
-            "[B] Si assembla la reazione di PCR, che viene poi aggiunta al campione precedentemente  suddiviso nelle diverse droplet,  quindi si effe ua l'amplificazione e poi la le ura",
-            "[C] nessuna delle altre risposte è corre a",
-            "[D] si assembla la reazione di PCR, che viene poi suddivisa nelle diverse droplet,  quindi si  effe ua l'amplificazione e poi la le ura  d"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1064,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Quali vantaggi offre la ricerca di mutazioni in NGS mediante pannelli rispe o agli approcci  whole genome o o exome sequencing?",
-        "opzioni": [
-            "[A] Tu e le risposte sono corre e",
-            "[B] consente di o enere una copertura migliore riguardo ai geni inclusi nel pannello",
-            "[C] è meno costosa",
-            "[D] offre una efficacia diagnos ca maggiore  a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1065,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "La figura rappresenta l'amplificazione basata sulla PCR di una porzione del gene HTT, con  primer che fiancheggiano la porzione del gene potenzialmente coinvolta dall'amplificazione di  triple e. La banda inferiore è quella dell'allele WT. Ogni corsia è e che ata con il numero di  ripe zioni della triple a CAG. quale delle seguen affermazioni è corre a?",
-        "opzioni": [
-            "[A] I pazien nelle corsie 7,8 e 9 possono o meno sviluppare la mala a",
-            "[B] solo il paziente in corsia 9 svilupperà la mala a",
-            "[C] il paziente in corsia 4 è l'unico che non svilupperà la mala a",
-            "[D] il paziente in corsia 6 non svilupperà la mala a, ma è probabile che la sua prole  eredi un allele mutante  d"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1066,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Esempi/o di test gene ci biochimici sono/è",
-        "opzioni": [
-            "[A] i test di screening neonatali",
-            "[B] tu e le altre risposte sono corre e",
-            "[C] il sequenziamento dire o dei geni codifican per la globina",
-            "[D] l'emocromo  a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1067,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Si osservi l'immagine. Quale delle seguen affermazioni è corre a?",
-        "opzioni": [
-            "[A] Nella foto, la presenza di HbF indica un paziente affe o da persistenza dell'emoglobina  fetale nella vita adulta",
-            "[B] l'immagine riferita ad un'analisi di spe rometria di massa delle specie emoglobina",
-            "[C] nella foto, la presenza di HbS indica un paziente affe o da talassemia",
-            "[D] l'immagine è riferita ad un'analisi HPLC di specie emoglobina  d"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1068,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Un test di screening consente la separazione della popolazione testata in due gruppi:",
-        "opzioni": [
-            "[A] Posi vi allo screening, per i quali è necessario effe uare un test diagnos co e nega vi  allo screening per i quali non sono richies altri test",
-            "[B] Veri e posi vi e veri nega vi",
-            "[C] Posi vi allo screening, per i quali non sono richies altri test, e nega vi allo screening,  per i quali è necessario effe uare un test diagnos co",
-            "[D] mala e sani   a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1069,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Qual è la corre a tra le seguen affermazioni rela ve al valore predi vo di un test posi vo:",
-        "opzioni": [
-            "[A] Indica la probabilità che un individuo che risulta posi vo al test sia effe vamente  malato",
-            "[B] è maggiore se la prevalenza della mala a è bassa",
-            "[C] è calcolato come rapporto tra i veri posi vi ed il numero totale di test effe ua",
-            "[D] hai calcolato come rapporto tra i veri posi vi falsi nega vi   a"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1070,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Come viene quan ficato il target mediante Droplet Digital PCR (ddPCR)?",
-        "opzioni": [
-            "[A] In base alla differenza tra il numero di droplet posi ve e nega ve per l'amplificazione  del target",
-            "[B] nessuna delle altre risposte è corre a",
-            "[C] in base al rapporto tra il numero di droplet posi ve e nega ve per l'amplificazione del  target",
-            "[D] in base alla somma del numero di droplet e posi ve e nega ve per amplificazione del  target  c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1071,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Allo scopo di monitorare la mala a minima residua (MRD) Quale dei seguen approcci è  possibile u lizzare?",
-        "opzioni": [
-            "[A] La ddPCR",
-            "[B] la citometria a flusso",
-            "[C] tu e le risposte sono corre e",
-            "[D] il Next Genera on Sequencing (NGS)  c"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1072,
+        "id": 1108,
         "categoria": "Medicina/Laboratorio",
         "testo": "Per rilevare le mutazioni in omozigosi mediante DHPLC:",
         "opzioni": [
@@ -866,19 +511,7 @@
         "corretta": "A"
     },
     {
-        "id": 1073,
-        "categoria": "Medicina/Laboratorio",
-        "testo": "Quale delle seguen affermazioni riguardo a un test gene co è corre a?",
-        "opzioni": [
-            "[A] È un test condo o sugli acidi nucleici, effe uato per evidenziare i cambiamen lega  al disturbo gene co",
-            "[B] È un test condo o sul DNA (geni o cromosomi), effe uato per evidenziare i  cambiamen lega al disturbo gene co",
-            "[C] nessuna delle risposte e corre a",
-            "[D] è un test condo o su una o tu e le componen gene che inclusi il DNA, RNA,  proteine e metaboli , effe uato per evidenziare i cambiamen lega al disturbo  gene co   d"
-        ],
-        "corretta": ""
-    },
-    {
-        "id": 1074,
+        "id": 1110,
         "categoria": "Medicina/Laboratorio",
         "testo": "Quale delle seguen affermazioni sulla tecnica High resolu on mel ng (HRM)  è falsa:",
         "opzioni": [
@@ -890,7 +523,7 @@
         "corretta": "B"
     },
     {
-        "id": 1075,
+        "id": 1111,
         "categoria": "Medicina/Laboratorio",
         "testo": "In quali circostanze vengono effe ua i test gene ci indire ?",
         "opzioni": [
@@ -902,15 +535,75 @@
         "corretta": "B"
     },
     {
-        "id": 1076,
+        "id": 1113,
         "categoria": "Medicina/Laboratorio",
-        "testo": "Quale delle seguen affermazioni sulla DHPLC è vera?",
+        "testo": "Il riscontro di DNA libero circolante (cell free DNA, cfDNA) nel plasma è:",
         "opzioni": [
-            "[A] Può essere u lizzate per determinare esa amente quale mutazione presente in un  campione",
-            "[B] Può essere u lizzata solo per evidenziare la presenza di mutazioni eterozigo",
-            "[C] Può essere u lizzata solo per evidenziare la presenza di alterazioni pun formi (1-2 nt)",
-            "[D] Può essere u lizzata solo per evidenziare la presenza di grandi inserzioni e delezioni  c"
+            "[A] Da me ere in correlazione con la presenza di metastasi",
+            "[B] Normale, entro il limite di 10 ng/l",
+            "[C] Normale, entro il limite di 10000 ng/l",
+            "[D] Sempre anomalo in individui sani"
         ],
-        "corretta": ""
+        "corretta": "C"
+    },
+    {
+        "id": 1114,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Quale dei seguen percorsi diagnos ci si può intraprendere in seguito ad un test di  screening neonatale per la fibrosi cis ca (dosaggio del tripsinogeno immunorea vo IRT)  posi vo:",
+        "opzioni": [
+            "[A] Il test di dosaggio dell’IRT è ripetuto e, se i valori di IRT si confermano eleva , si può  effe uare il test del sudore",
+            "[B] Si procede al sequenziamento del gene codificante il tripsinogeno immunorea vo per  determinare se siano presen mutazioni correlate alla fibrosi cis ca",
+            "[C] Si determina la concentrazione di ioni Cl nel sangue e nel sudore",
+            "[D] Nessuno dei percorsi descri è a uabile"
+        ],
+        "corretta": "A"
+    },
+    {
+        "id": 1115,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Un laboratorio esegue un test Southern Blo ng per rilevare una mutazione pun forme in  un gene, con una sonda specifica per la sequenza WT. Per rilevare quan più mutan possibile,  quale delle seguen affermazioni è corre a?",
+        "opzioni": [
+            "[A] L’ibridazione DNA-sonda dovrebbe essere effe uata in condizioni di alta stringenza:  maggiore forza ionica e temperatura più bassa",
+            "[B] L’ibridazione DNA-sonda deve essere effe uata in condizioni di alta stringenza: forza ionica  inferiore e temperatura più elevata",
+            "[C] L’ibridazione DNA-sonda deve essere effe uata in condizioni di bassa stringenza: forza  ionica inferiore e temperatura più elevata",
+            "[D] L’ibridazione DNA-sonda deve essere effe uata in condizioni di bassa stringenza: maggiore  forza ionica e temperatura più bassa"
+        ],
+        "corretta": "B"
+    },
+    {
+        "id": 1116,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Quale delle seguen affermazioni sui marcatori tumorali agnos ci è FALSA:",
+        "opzioni": [
+            "[A] Il carico mutazionale del tumore è un marcatore agnos co",
+            "[B] La instabilità dei microsatelli è un marcatore agnos co",
+            "[C] Sono marcatori tumorali non ancora valida",
+            "[D] Sono cara eris che gene che comuni a diversi pi di tumore in maniera trasversale"
+        ],
+        "corretta": "C"
+    },
+    {
+        "id": 1117,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Una PCR mul plex è definita come:",
+        "opzioni": [
+            "[A] Una reazione PCR in cui un singolo campione di DNA viene amplificato da due o più set di  primer diversi",
+            "[B] Una reazione PCR in cui diverse sonde allele specifico si ibridizzano ai prodo di  amplificazione",
+            "[C] Una reazione PCR in cui l’amplificazione viene eseguita u lizzando temperature di  ibridazione variabili",
+            "[D] Una reazione PCR in cui i campioni di DNA vengono amplifica da un unico set di primer"
+        ],
+        "corretta": "A"
+    },
+    {
+        "id": 1118,
+        "categoria": "Medicina/Laboratorio",
+        "testo": "Per l’estrazione del DNA tumorale circolante (ctDNA) è indicato:",
+        "opzioni": [
+            "[A] Effe uare un prelievo di sangue in presenza di DNasi e separare il plasma immediatamente  dopo il prelievo",
+            "[B] Effe uare un prelievo di sangue in presenza di an coagulan (es.EDTA) e separare il siero  immediatamente dopo il prelievo",
+            "[C] Nesuna delle altre opzioni è corre a",
+            "[D] Effe uare un prelievo di sangue in presenza di an coagulan (es.EDTA) e separare il plasma  immediatamente dopo il prelievo"
+        ],
+        "corretta": "D"
     }
 ]
